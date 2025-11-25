@@ -1,0 +1,191 @@
+/* estilo geral (pra nao se perder,rs) */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background-color: #000;
+    height: 100vh;
+}
+
+.interface{
+    max-width: 1200px;
+    margin: 0% auto;
+}
+
+.flex{
+    display: flex;
+}
+
+.contato button{
+    padding: 10px 40px;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: rgb(18, 232, 2);
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    
+}
+
+/* estilo do cabeçalho */
+
+header{
+    padding: 40px 4%;
+}
+
+header > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a{
+    color: #8f8f8f;
+    text-decoration: none; 
+    display: inline-block;
+
+}
+
+header a:hover{
+    color: #fff;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+header nav {
+    list-style: none;
+
+}
+header nav ul li{
+    display: inline-block;
+    padding: 0 40px;
+}
+
+
+
+.contato button:hover, form .btn-enviar input:hover{
+    box-shadow: 0px 0px 10px #4a4a4a;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+/* estilo do topo do site */
+
+section.topo{
+    padding: 40px 4%;
+
+}
+
+section.Topo-do-site.flex{
+    align-items: center;
+    justify-content: center;
+    gap: 90px ;
+}
+
+.topo-site h1{
+    color: #fff;
+    font-size: 50px;
+    line-height: 60px;
+}
+
+.topo-site p{
+    color: #fff;
+    margin: 40px 0 ;
+    font-size: 20px;
+    
+}
+/* estilo do  sobre  mim */
+
+section.sobre{
+    padding: 40px 4%;
+}
+
+section.sobre .flex{
+    align-items: center;
+    gap: 60px;
+}
+
+.sobre .txt-sobre{
+    color: #fff;
+}
+
+.sobre .txt-sobre h2{
+    font-size: 50px;
+    line-height: 60px;
+    margin-bottom: 30px;
+}
+
+.sobre .txt-sobre h2 span{
+    color: rgb(13, 207, 13);
+    display: block;
+    
+
+}
+
+.sobre .txt-sobre p{
+    margin: 20px 0;
+    text-align: justify;
+}
+
+section .portfolio{
+    padding: 80px 4%;
+    box-shadow: 0 0 40px #ffffff38;
+}
+
+.img-port{
+    width: 360px;
+    height: 460;
+    background-color: green;
+}
+
+
+/* estilo do  sformulariom */
+
+section.formulario{
+    padding: 80px 4%;
+}
+
+form{
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: -400px;
+}
+
+form input, form textarea{
+    width: 100%;
+    background-color: #2f2f2f2c;
+    border: 0;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 18px;
+}
+
+form textarea{
+    resize: none;
+}
+
+form .btn-enviar{
+    margin-top: 20px;
+    text-align: center;
+}
+
+form .btn-enviar input{
+    width: 120px;
+    background-color: rgb(13, 207, 13);
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
